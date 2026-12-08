@@ -508,24 +508,14 @@ figcaption .hint {
   margin: 0 0 0.9rem;
   hyphens: auto;
 }
-.abstract > p:not(.label):not(.keywords) {
+.abstract > p:not(.label) {
   text-align: justify;
   text-justify: inter-word;
 }
 @media (max-width: 640px) {
-  .abstract > p:not(.label):not(.keywords) {
+  .abstract > p:not(.label) {
     text-align: left;
   }
-}
-.keywords {
-  font-size: 0.92rem;
-  color: var(--ink-soft);
-  font-style: italic;
-}
-.keywords b {
-  font-style: normal;
-  font-weight: 500;
-  color: var(--ink);
 }
 
 mark {
