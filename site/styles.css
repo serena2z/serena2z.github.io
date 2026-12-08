@@ -96,27 +96,6 @@ img {
   transform: scaleX(var(--p, 0));
 }
 
-/* ─── Preprint stamp in the margin ─── */
-.stamp {
-  position: fixed;
-  left: 1.1rem;
-  top: 50%;
-  margin: 0;
-  transform: translateY(-50%) rotate(180deg);
-  writing-mode: vertical-rl;
-  font-family: var(--mono);
-  font-size: 0.72rem;
-  letter-spacing: 0.08em;
-  color: var(--muted);
-  opacity: 0.55;
-  white-space: nowrap;
-}
-@media (max-width: 1100px) {
-  .stamp {
-    display: none;
-  }
-}
-
 /* ─── Layout ─── */
 .page {
   max-width: 64rem;
