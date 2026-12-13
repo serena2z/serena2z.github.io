@@ -902,6 +902,142 @@ a.entry-link:hover .tags span {
   text-align: center;
 }
 
+/* ─── Essay pages ─── */
+body.essay .contents {
+  margin-top: 9.5rem;
+}
+
+.essay-nav {
+  margin-bottom: 2.25rem;
+}
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-family: var(--mono);
+  font-size: 0.78rem;
+  text-decoration: none;
+  color: var(--ink-soft);
+  padding: 0.2rem 0;
+  transition: color 0.25s;
+}
+.back-link .arrow {
+  margin-left: 0;
+  font-size: 0.9em;
+  transition: transform 0.35s var(--ease-spring);
+}
+.back-link:hover {
+  color: var(--ink);
+}
+.back-link:hover .arrow {
+  transform: translateX(-4px);
+}
+
+.essay-header {
+  margin-bottom: 2.5rem;
+  padding-bottom: 2rem;
+  border-bottom: 1px solid var(--rule);
+}
+.essay-title {
+  margin: 0;
+  font-weight: 400;
+  font-size: clamp(2rem, 5.5vw, 2.85rem);
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  font-variation-settings: 'opsz' 72;
+}
+.essay-disclaimer {
+  margin: 1.5rem 0 0;
+  padding: 1rem 1.2rem;
+  background: var(--paper-deep);
+  border-left: 2px solid var(--blush);
+  border-radius: 0 0.5rem 0.5rem 0;
+  font-size: 0.98rem;
+  line-height: 1.6;
+  color: var(--ink-soft);
+}
+.essay-disclaimer strong {
+  font-family: var(--mono);
+  font-weight: 500;
+  font-size: 0.74rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--rose);
+  margin-right: 0.4rem;
+}
+
+.essay-body .section {
+  margin-top: 2.75rem;
+}
+.essay-body .section:first-child {
+  margin-top: 0;
+}
+.essay-body .section-h {
+  display: flex;
+  align-items: baseline;
+  gap: 0.75rem;
+  margin: 0 0 1.15rem;
+  font-size: 1.35rem;
+  line-height: 1.32;
+}
+.essay-body p {
+  margin: 0 0 1.15rem;
+}
+.essay-body p:last-child {
+  margin-bottom: 0;
+}
+.essay-body ul,
+.essay-body ol {
+  margin: 0 0 1.2rem;
+  padding-left: 1.4rem;
+}
+.essay-body li {
+  margin-bottom: 0.55rem;
+}
+.essay-body li:last-child {
+  margin-bottom: 0;
+}
+.essay-body ol li::marker {
+  font-family: var(--mono);
+  font-size: 0.85em;
+  color: var(--rose);
+}
+.essay-body ul li::marker {
+  color: var(--blush);
+}
+
+.essay-tldr {
+  padding: 1.35rem 1.45rem;
+  background: var(--paper-deep);
+  border: 1px solid var(--rule);
+  border-left: 2.5px solid var(--rose);
+  border-radius: 0.6rem;
+}
+.essay-tldr .label {
+  margin-bottom: 0.5rem;
+}
+
+.essay-notes {
+  padding-top: 2rem;
+  border-top: 1px solid var(--rule);
+  font-size: 1rem;
+  color: var(--ink-soft);
+}
+.essay-notes .note-label {
+  font-family: var(--mono);
+  font-size: 0.78rem;
+  color: var(--rose);
+  margin-right: 0.35rem;
+}
+
+.essay-footer-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--rule);
+}
+
 /* ─── Reduced motion: everything simply appears ─── */
 @media (prefers-reduced-motion: reduce) {
   html {

@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>AI takeoff in biology (not RSI) — Serena</title>
+    <meta
+      name="description"
+      content="Whether AI takeoff in biology will happen, what it might look like, and whether models can build a deeper mechanistic understanding of biology than humans."
+    />
+    <meta name="theme-color" content="#fbf8f3" />
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..500&family=IBM+Plex+Mono:wght@400;500&family=Caveat:wght@500;600&display=swap"
+    />
+    <link rel="stylesheet" href="../styles.css" />
+  </head>
+  <body class="essay">
+    <div class="progress" aria-hidden="true"><span></span></div>
+
+    <div class="page">
+      <aside class="contents" aria-label="Contents">
+        <p class="contents-title">Contents</p>
+        <ol>
+          <li><a href="#overview"><span>0</span>Overview</a></li>
+          <li><a href="#complexity"><span>1</span>Complexity</a></li>
+          <li><a href="#physical-world"><span>2</span>Physical world</a></li>
+          <li><a href="#tldr"><span>3</span>TLDR</a></li>
+          <li><a href="#notes"><span>§</span>Notes</a></li>
+        </ol>
+      </aside>
+
+      <main>
+        <nav class="essay-nav" aria-label="Back to home">
+          <a class="back-link" href="../index.html#writing">
+            <span class="arrow" aria-hidden="true">←</span> Serena
+          </a>
+        </nav>
+
+        <header class="essay-header" id="top">
+          <p class="kicker">Writing · Dec 2026</p>
+          <h1 class="essay-title">AI takeoff in biology (not RSI)</h1>
+          <p class="essay-disclaimer">
+            <strong>Disclaimer</strong>
+            The point of this essay is to discuss if AI takeoff in biology will happen and what it
+            might look like. It’s not about RSI though it could be; in particular if you assume RSI
+            will happen (aka continual learning and data efficiency) then it seems trivial to assume
+            that AI will learn biology better than humans and the results might look similar.
+          </p>
+        </header>
+
+        <article class="essay-body">
+          <section id="overview" class="section is-in">
+            <p>
+              The way AI accelerates biology today is it serves as a reasoning engine and an
+              orchestrator. Agentic systems like Biomni, which has an environment where it can call
+              a computer and a range of specialized tools (imaging models, pipelines, etc.). At
+              scale (or even mini scale), many Biomnis can search through thousands of papers, messy
+              datasets, and experimental records to synthesize findings that no human would be able
+              to connect (think Riemann Hypothesis solution). Its ceiling, however, is human-legible
+              knowledge plus whatever experiments it can run.
+            </p>
+            <p>
+              This kind of system is already exemplary and I’d say at the level of a top-tier human
+              biologist. But I believe such a system needs good infrastructure and a curated
+              environment which provides it the ability to do its tasks, including connections to
+              CROs or intermediate outputs from hyperspecialized models.
+            </p>
+            <p>
+              But could AI be better than this beyond just pure reasoning and less hallucination?
+              Could it build a better mechanistic understanding of biology than us?
+            </p>
+            <p>
+              To give the simplest example — human biologists spent decades trying to model protein
+              folding with various human-principled rules (physics), but AlphaFold, which trained
+              directly on raw experimental structures and sequences, built an internal notion of how
+              proteins fold that outperforms ours.
+            </p>
+            <p>
+              To give a more complex scenario — it seems plausible that training on dense biological
+              data can allow LLMs to build internal understanding of human biology or human organs
+              or human cells despite all the edge cases. This internal understanding might allow us
+              to discover fundamental constructs about biology (which can move the discipline to
+              become a more rigorous science) or it might just be absolutely unable to be
+              compartmentalized by us. A good test is if it can accurately predict the outcome of an
+              experiment it hasn’t seen, without a human-readable theory to reason from.
+            </p>
+            <p>There are a couple reasons why people normally believe the above is not possible:</p>
+            <ol>
+              <li>Biology is too complex to be modelled by a LLM.</li>
+              <li>
+                Biology is constrained by the physical world; experiments are slow, expensive, noisy
+                which limit how much data we can generate and how fast we can verify the models.
+              </li>
+            </ol>
+            <p>Here are my concrete thoughts on each of the two reasons.</p>
+          </section>
+
+          <section id="complexity" class="section" aria-labelledby="complexity-h">
+            <h2 id="complexity-h" class="section-h">
+              <span class="num">1</span>
+              <span class="h-text"
+                >All of biology’s complexities cannot be compressed or modelled by a LLM</span
+              >
+            </h2>
+            <p>
+              The argument here is that biology is too fundamentally complex as a system to be
+              modelled well, whether it’s the modalities of data collected in this field, or the
+              messy, dynamic system in which biology operates. In other words, I believe this
+              question boils down to if biology pretraining scales to its domain as well as math,
+              coding, or even language. Put simply, people believe it will not scale because:
+            </p>
+            <ol>
+              <li>Not all data is reduced well in token formats like video / large imaging</li>
+              <li>A lot of the data is ungeneralizable</li>
+              <li>Not enough data</li>
+            </ol>
+            <p>Why we believe this is not true:</p>
+            <ul>
+              <li>
+                <strong>Re (1):</strong> Imagine taking high resolution videos and reducing loss on
+                that video model. It’d be inefficient, but there’s a mapping from video → tokens,
+                just like photo → tokens or text → tokens. It’s tricky to create an efficient
+                mapping of biology to tokens, but (according to EAJGTMR) Anthropic is working on
+                this and has cracked it for many subsets of biology.
+              </li>
+              <li>
+                <strong>Re (3):</strong> If we believe in data efficiency improvements (e.g. parts
+                of RSI) then we will need less data over time.
+              </li>
+              <li>
+                <strong>Re (2) and (3):</strong> They are the harder problems to solve. But over
+                time, you can imagine collecting better data via either simulated or async training
+                in real environments created for a desired use case.
+              </li>
+            </ul>
+            <p>It seems the crux of the problem is:</p>
+            <ul>
+              <li>
+                Do we believe there’s a hard subset of biology that’s either a) not reducible to
+                tokens, or b) it’s impossible to get good quality data at a reasonable cost (e.g.
+                human tox)? If so, can you still get to a superhuman researcher that can create
+                novel therapeutics without this field?
+              </li>
+              <li>
+                For the above, even with a superintelligent AI/bio researcher in other domains, can
+                they still not find a way to get good quality data at reasonable cost?
+              </li>
+            </ul>
+            <p>
+              With more time I’d have wanted to think through the subdomains specifically but alas
+              this was done on a 5 hour flight. (The EAJGTMR thinks there are domains where it’s
+              really costly to get this data, but doesn’t think it’s a barrier to a superhuman
+              researcher.)
+            </p>
+          </section>
+
+          <section id="physical-world" class="section" aria-labelledby="physical-h">
+            <h2 id="physical-h" class="section-h">
+              <span class="num">2</span>
+              <span class="h-text">Biology is constrained by the physical world.</span>
+            </h2>
+            <p>
+              Here the argument is a different take than that above, namely that we can probably
+              achieve modelling biological complexity, but it will be incredibly slow and expensive.
+              And even if we had a great model that can make cures, we’d still have to verify
+              results experimentally. And this would take a very long time both operationally
+              (clinical trials) and policy wise.
+            </p>
+            <p>
+              We do agree that biology will move slower than other fields, both to generate data and
+              to verify results. Still, two things are working in the opposite direction. First, the
+              physical bottleneck itself is shrinking: automated labs and better assays are steadily
+              making experiments faster and cheaper (the cost of VHH design, for example, has
+              already halved from $10k to $5k), and AI can accelerate the fundamental tooling behind
+              those workflows. Second, and more importantly, you don’t need instant experiments if
+              you run far fewer of them. If you have superhuman models (with their own mechanistic
+              understanding) working on hard biological problems, you can narrow 10 million
+              possibilities down to 5 strong candidates and only pay to validate those. Put together,
+              even with real-world verification constraints, you can easily end up with a 10–100x
+              speedup over modern biology, which is already insane (think a century’s worth of
+              research compressed into a year).
+            </p>
+          </section>
+
+          <section id="tldr" class="section essay-tldr" aria-labelledby="tldr-h">
+            <p id="tldr-h" class="label">TLDR</p>
+            <p>
+              It seems quite plausible where we need to prepare for a future where the
+              <em>models</em> themselves are the true value proposition for science versus just
+              generally smart models we can enhance for biology. Unfortunately, the big modelling
+              labs will likely own this layer and can potentially segment others from using it.
+            </p>
+          </section>
+
+          <section id="notes" class="section essay-notes" aria-labelledby="notes-h">
+            <h2 id="notes-h" class="section-h">
+              <span class="num">§</span>
+              <span class="h-text">Notes</span>
+            </h2>
+            <p>
+              <span class="note-label">Note 1:</span> The data to train these models is becoming
+              increasingly important. It seems like the most useful data will need to be generated
+              (or is privately owned) and not public. Many companies like Isomorphic et al. are
+              betting that they have the data and can build these “in silico” models. But frontier
+              labs are looking to buy and/or generate these datasets, and also have the compute and
+              talent needed to create these models.
+            </p>
+            <p>
+              <span class="note-label">Note 2:</span> In practice, this transition won’t be a binary
+              switch overnight. For a while, we’ll likely live on a continuum between tool-using
+              scientific reasoners and truly bio-native foundation models, but knowing where value
+              is migrating is worth thinking about now.
+            </p>
+          </section>
+        </article>
+
+        <footer class="notes">
+          <div class="essay-footer-nav">
+            <a class="back-link" href="../index.html#writing">
+              <span class="arrow" aria-hidden="true">←</span> Back to writing
+            </a>
+            <a class="back-link" href="#top">Top ↑</a>
+          </div>
+          <p class="colophon">
+            Set in Newsreader &amp; IBM Plex Mono.
+            <br />© Serena
+          </p>
+        </footer>
+      </main>
+    </div>
+
+    <script src="../main.js" defer></script>
+  </body>
+</html>

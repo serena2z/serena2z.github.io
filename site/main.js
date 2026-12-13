@@ -30,6 +30,7 @@
   const bar = document.querySelector('.progress span');
   let ticking = false;
   const updateProgress = () => {
+    if (!bar) return;
     const max = root.scrollHeight - root.clientHeight;
     bar.style.setProperty('--p', max > 0 ? Math.min(1, window.scrollY / max) : 0);
     ticking = false;
@@ -84,7 +85,7 @@
     sections.forEach((s) => {
       if (s.getBoundingClientRect().top < line) current = s.id;
     });
-    if (window.innerHeight + window.scrollY >= root.scrollHeight - 4) {
+    if (sections.length && window.innerHeight + window.scrollY >= root.scrollHeight - 4) {
       current = sections[sections.length - 1].id;
     }
     setActive(current);
