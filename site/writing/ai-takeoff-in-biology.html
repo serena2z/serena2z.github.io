@@ -45,29 +45,29 @@
           <h1 class="essay-title">AI takeoff in biology</h1>
           <p class="essay-disclaimer">
             <strong>Disclaimer</strong>
-            The point of this essay is to discuss if AI takeoff in biology will happen and what it
-            might look like. It’s not about RSI though it could be; in particular if you assume RSI
-            will happen then it seems trivial to assume
-            that AI will learn biology better than humans and the results might look similar.
+            The point of this essay is to discuss whether AI takeoff in biology will happen and what
+            it might look like. It’s not about RSI, though it could be; in particular, if you assume
+            RSI will happen, then it seems trivial to assume that AI will learn biology better than
+            humans, and the results might look similar.
           </p>
         </header>
 
         <article class="essay-body">
           <section id="overview" class="section is-in">
             <p>
-              The way AI accelerates biology today is it serves as a reasoning engine and an
-              orchestrator. Agentic systems like Biomni, which has an environment where it can call
-              a computer and a range of specialized tools (imaging models, pipelines, etc.). At
-              scale (or even mini scale), many Biomnis can search through thousands of papers, messy
+              The way AI accelerates biology today is that it serves as a reasoning engine and an
+              orchestrator. An agentic system like Biomni has an environment where it can call a
+              computer and a range of specialized tools (imaging models, pipelines, etc.). At scale
+              (or even mini scale), many Biomnis can search through thousands of papers, messy
               datasets, and experimental records to synthesize findings that no human would be able
               to connect (think Riemann Hypothesis solution). Its ceiling, however, is human-legible
               knowledge plus whatever experiments it can run.
             </p>
             <p>
-              This kind of system is already exemplary and I’d say at the level of a top-tier human
-              biologist. But I believe such a system needs good infrastructure and a curated
-              environment which provides it the ability to do its tasks, including connections to
-              CROs or intermediate outputs from hyperspecialized models.
+              This kind of system is already exemplary and, I’d say, at the level of a top-tier
+              human biologist. But I believe such a system needs good infrastructure and a curated
+              environment that provides it with the ability to do its tasks, including connections
+              to CROs or intermediate outputs from hyperspecialized models.
             </p>
             <p>
               But could AI be better than this beyond just pure reasoning and less hallucination?
@@ -81,19 +81,22 @@
             </p>
             <p>
               To give a more complex scenario — it seems plausible that training on dense biological
-              data can allow LLMs to build internal understanding of human biology or human organs
+              data can allow LLMs to build an internal understanding of human biology, human organs,
               or human cells despite all the edge cases. This internal understanding might allow us
               to discover fundamental constructs about biology (which can move the discipline to
               become a more rigorous science) or it might just be absolutely unable to be
-              compartmentalized by us. A good test is if it can accurately predict the outcome of an
-              experiment it hasn’t seen, without a human-readable theory to reason from.
+              compartmentalized by us. A good test is whether it can accurately predict the outcome
+              of an experiment it hasn’t seen, without a human-readable theory to reason from.
             </p>
-            <p>There are a couple reasons why people normally believe the above is not possible:</p>
+            <p>
+              There are a couple of reasons why people normally believe the above is not possible:
+            </p>
             <ol>
-              <li>Biology is too complex to be modelled by a LLM.</li>
+              <li>Biology is too complex to be modeled by an LLM.</li>
               <li>
-                Biology is constrained by the physical world; experiments are slow, expensive, noisy
-                which limit how much data we can generate and how fast we can verify the models.
+                Biology is constrained by the physical world; experiments are slow, expensive, and
+                noisy, which limits how much data we can generate and how fast we can verify the
+                models.
               </li>
             </ol>
             <p>Here are my concrete thoughts on each of the two reasons.</p>
@@ -103,33 +106,33 @@
             <h2 id="complexity-h" class="section-h">
               <span class="num">1</span>
               <span class="h-text"
-                >All of biology’s complexities cannot be compressed or modelled by a LLM</span
+                >All of biology’s complexities cannot be compressed or modeled by an LLM</span
               >
             </h2>
             <p>
               The argument here is that biology is too fundamentally complex as a system to be
-              modelled well, whether it’s the modalities of data collected in this field, or the
-              messy, dynamic system in which biology operates. In other words, I believe this
-              question boils down to if biology pretraining scales to its domain as well as math,
+              modeled well, whether it’s the modalities of data collected in this field or the messy,
+              dynamic system in which biology operates. In other words, I believe this question
+              boils down to whether biology pretraining scales to its domain as well as math,
               coding, or even language. Put simply, people believe it will not scale because:
             </p>
             <ol>
-              <li>Not all data is reduced well in token formats like video / large imaging</li>
-              <li>A lot of the data is ungeneralizable</li>
-              <li>Not enough data</li>
+              <li>Not all data reduces well to token formats (like video or large imaging).</li>
+              <li>A lot of the data is ungeneralizable.</li>
+              <li>There is not enough data.</li>
             </ol>
             <p>Why we believe this is not true:</p>
             <ul>
               <li>
-                <strong>Re (1):</strong> Imagine taking high resolution videos and reducing loss on
+                <strong>Re (1):</strong> Imagine taking high-resolution videos and reducing loss on
                 that video model. It’d be inefficient, but there’s a mapping from video → tokens,
                 just like photo → tokens or text → tokens. It’s tricky to create an efficient
-                mapping of biology to tokens, but Anthropic is working on
-                this and has cracked it for many subsets of biology.
+                mapping of biology to tokens, but Anthropic is working on this and has cracked it
+                for many subsets of biology.
               </li>
               <li>
-                <strong>Re (3):</strong> If we believe in data efficiency improvements (e.g. parts
-                of RSI) then we will need less data over time.
+                <strong>Re (3):</strong> If we believe in data efficiency improvements (e.g., parts
+                of RSI), then we will need less data over time.
               </li>
               <li>
                 <strong>Re (2) and (3):</strong> They are the harder problems to solve. But over
@@ -140,19 +143,19 @@
             <p>It seems the crux of the problem is:</p>
             <ul>
               <li>
-                Do we believe there’s a hard subset of biology that’s either a) not reducible to
-                tokens, or b) it’s impossible to get good quality data at a reasonable cost (e.g.
-                human tox)? If so, can you still get to a superhuman researcher that can create
-                novel therapeutics without this field?
+                Do we believe there’s a hard subset of biology that’s either (a) not reducible to
+                tokens, or (b) impossible to collect good-quality data for at a reasonable cost
+                (e.g., human tox)? If so, can you still get to a superhuman researcher that can
+                create novel therapeutics without this field?
               </li>
               <li>
                 For the above, even with a superintelligent AI/bio researcher in other domains, can
-                they still not find a way to get good quality data at reasonable cost?
+                they still not find a way to get good-quality data at a reasonable cost?
               </li>
             </ul>
             <p>
-              With more time I’d have wanted to think through the subdomains specifically but alas
-              this was done on a 5 hour flight. There are definitely domains where it’s really
+              With more time, I’d have wanted to think through the subdomains specifically, but
+              alas, this was done on a 5-hour flight. There are definitely domains where it’s really
               costly to get this data, though I don’t think it’s a barrier to a superhuman
               researcher.
             </p>
@@ -161,18 +164,18 @@
           <section id="physical-world" class="section" aria-labelledby="physical-h">
             <h2 id="physical-h" class="section-h">
               <span class="num">2</span>
-              <span class="h-text">Biology is constrained by the physical world.</span>
+              <span class="h-text">Biology is constrained by the physical world</span>
             </h2>
             <p>
-              Here the argument is a different take than that above, namely that we can probably
-              achieve modelling biological complexity, but it will be incredibly slow and expensive.
-              And even if we had a great model that can make cures, we’d still have to verify
-              results experimentally. And this would take a very long time both operationally
-              (clinical trials) and policy wise.
+              Here the argument is a different take from the one above, namely that we can probably
+              succeed at modeling biological complexity, but it will be incredibly slow and
+              expensive. And even if we had a great model that could make cures, we’d still have to
+              verify results experimentally. And this would take a very long time both operationally
+              (clinical trials) and policy-wise.
             </p>
             <p>
-              We do agree that biology will move slower than other fields, both to generate data and
-              to verify results. Still, two things are working in the opposite direction. First, the
+              We do agree that biology will move more slowly than other fields, both to generate
+              data and to verify results. Still, two things are working in the opposite direction. First, the
               physical bottleneck itself is shrinking: automated labs and better assays are steadily
               making experiments faster and cheaper (the cost of VHH design, for example, has
               already halved from $10k to $5k), and AI can accelerate the fundamental tooling behind
@@ -189,9 +192,9 @@
           <section id="tldr" class="section essay-tldr" aria-labelledby="tldr-h">
             <p id="tldr-h" class="label">TLDR</p>
             <p>
-              It seems quite plausible where we need to prepare for a future where the
+              It seems quite plausible that we need to prepare for a future where the
               <em>models</em> themselves are the true value proposition for science versus just
-              generally smart models we can enhance for biology. Unfortunately, the big modelling
+              generally smart models we can enhance for biology. Unfortunately, the big modeling
               labs will likely own this layer and can potentially segment others from using it.
             </p>
           </section>
@@ -204,8 +207,8 @@
             <p>
               <span class="note-label">Note 1:</span> The data to train these models is becoming
               increasingly important. It seems like the most useful data will need to be generated
-              (or is privately owned) and not public. Many companies like Isomorphic et al. are
-              betting that they have the data and can build these “in silico” models. But frontier
+              (or is privately owned) and not public. Many companies, like Isomorphic and others,
+              are betting that they have the data and can build these “in silico” models. But frontier
               labs are looking to buy and/or generate these datasets, and also have the compute and
               talent needed to create these models.
             </p>
