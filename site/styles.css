@@ -986,6 +986,14 @@ body.essay .contents {
 .essay-body p:last-child {
   margin-bottom: 0;
 }
+.essay-body a {
+  text-decoration: none;
+  background: linear-gradient(var(--blush), var(--blush)) no-repeat 0 100% / 100% 1.5px;
+  transition: background-size 0.35s var(--ease-out);
+}
+.essay-body a:hover {
+  background-size: 100% 40%;
+}
 .essay-body ul,
 .essay-body ol {
   margin: 0 0 1.2rem;
